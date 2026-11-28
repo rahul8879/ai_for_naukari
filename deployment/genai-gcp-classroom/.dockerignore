@@ -1,0 +1,11 @@
+venv/
+.env
+.env.*
+.git/
+.github/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+tests/
+gha-creds-*.json
